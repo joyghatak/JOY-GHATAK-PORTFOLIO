@@ -66,28 +66,6 @@
 
     .skip-link:focus { left: 1rem; }
 
-    .project-visual {
-      margin: 0.9rem 0;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      background: #0b1120;
-    }
-
-    .project-visual img {
-      display: block;
-      width: 100%;
-      max-height: 300px;
-      object-fit: contain;
-    }
-
-    .project-visual figcaption {
-      padding: 0.55rem 0.75rem;
-      color: var(--muted);
-      font-size: 0.76rem;
-      border-top: 1px solid var(--border);
-    }
-
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         scroll-behavior: auto !important;
@@ -798,10 +776,6 @@
           <span class="card-badge">PyTorch • Attention U-Net • EfficientNet-B0 • MC Dropout</span>
         </div>
         <div class="muted">
-          <figure class="project-visual">
-            <img src="https://raw.githubusercontent.com/joyghatak/Neuroscan-AI/main/neuroscan_v3_artifacts/neuroscan_v3_artifacts/xai/unified_glioma.png" alt="NeuroScan AI example showing a brain MRI explanation visualisation" loading="lazy" />
-            <figcaption>Example explainability output from the NeuroScan AI repository.</figcaption>
-          </figure>
           <p style="margin: 0 0 0.5rem 0; line-height: 1.5; color: #d1d5db;">
             Research implementation for brain MRI analysis — combining 
             <strong>Otsu skull-stripping</strong>, an <strong>Attention U-Net</strong> for sub-region tumour segmentation & ROI extraction, 
