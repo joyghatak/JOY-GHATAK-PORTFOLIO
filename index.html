@@ -2,9 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Joy Ghatak | Portfolio</title>
+  <title>Joy Ghatak | Software Development & Applied AI/ML</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Portfolio of Joy Ghatak, B.Tech CSE student and aspiring software developer focused on AI/ML and Full-Stack Cloud Systems." />
+  <meta name="description" content="Joy Ghatak — B.Tech Computer Science student building applied AI/ML, computer vision and full-stack software projects. Explore project evidence, source code and live demos." />
+  <meta name="theme-color" content="#050816" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Joy Ghatak | Software Development & Applied AI/ML" />
+  <meta property="og:description" content="Applied AI/ML, computer vision and full-stack software projects — with source code, demos and documented limitations." />
+  <meta property="og:url" content="https://joyghatak.github.io/JOY-GHATAK-PORTFOLIO/" />
+  <link rel="canonical" href="https://joyghatak.github.io/JOY-GHATAK-PORTFOLIO/" />
   <style>
     :root {
       --bg: #050816;
@@ -39,6 +45,56 @@
     }
     a:hover {
       text-decoration: underline;
+    }
+
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #fbbf24;
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.5rem;
+      z-index: 100;
+      padding: 0.65rem 1rem;
+      background: #f8fafc;
+      color: #020617;
+      border-radius: 8px;
+    }
+
+    .skip-link:focus { left: 1rem; }
+
+    .project-visual {
+      margin: 0.9rem 0;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #0b1120;
+    }
+
+    .project-visual img {
+      display: block;
+      width: 100%;
+      max-height: 300px;
+      object-fit: contain;
+    }
+
+    .project-visual figcaption {
+      padding: 0.55rem 0.75rem;
+      color: var(--muted);
+      font-size: 0.76rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
     }
 
     /* Layout */
@@ -298,9 +354,12 @@
       border-radius: var(--radius-xl);
       border: 1px solid var(--border);
       padding: 1.1rem 1.25rem;
-      box-shadow: 0 10px 30px rgba(15,23,42,0.9);
+      box-shadow: 0 10px 30px rgba(15,23,42,0.55);
       font-size: 0.88rem;
+      min-width: 0;
     }
+
+    .card a { overflow-wrap: anywhere; }
 
     .card-featured {
       border-color: rgba(56,189,248,0.4);
@@ -434,6 +493,7 @@
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
   <div class="container">
     <nav class="nav">
@@ -452,29 +512,27 @@
   </div>
 </header>
 
-<main class="container">
+<main class="container" id="main-content">
   <!-- HERO -->
   <section class="hero" id="top">
     <div>
       <div class="hero-badge">
         <span class="hero-badge-dot"></span>
-        Open to Internships • B.Tech CSE (2024–2028)
+        B.Tech CSE • UEM Kolkata • Class of 2028
       </div>
       <h1>
         Hi, I’m <span>Joy Ghatak</span> 👋
       </h1>
       <p class="hero-subtitle">
-        Aspiring Software Developer • Applied AI/ML & Medical CV Engineer • B.Tech in CSE @ UEM Kolkata
+        Software Development • Applied AI/ML • Computer Vision
       </p>
       <p class="hero-summary">
-        I’m passionate about building robust, production-ready AI/ML solutions, medical computer vision systems, and full-stack cloud applications.
-        I specialize in developing explainable deep learning pipelines and scalable web architectures that combine clean software design, strict security, and real-world reliability.
+        I build applied machine-learning, computer-vision and full-stack software projects. My work focuses on turning ideas into inspectable prototypes through model development, evaluation, application engineering and clear technical documentation.
       </p>
 
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#contact">
-          Contact Me
-        </a>
+        <a class="btn btn-primary" href="#projects">Explore Projects</a>
+        <a class="btn btn-outline" href="#contact">Contact Me</a>
         <a class="btn btn-outline" href="https://github.com/joyghatak" target="_blank">
           View GitHub
         </a>
@@ -493,7 +551,7 @@
 
       <div class="hero-meta">
         CGPA: <strong>8.69</strong> (Year 1), <strong>8.39</strong> (Year 2)<br />
-        Interested in: Deep Learning, Medical Computer Vision, Full-Stack Cloud Systems, Cybersecurity
+        Focus: Applied AI/ML, Computer Vision, Software Engineering
         <div class="badge-row">
           <span class="pill">Python</span>
           <span class="pill">PyTorch</span>
@@ -512,10 +570,7 @@
       <span class="accent"></span> About Me
     </h2>
     <p class="muted" style="font-size: 0.94rem; max-width: 48rem;">
-      I’m an aspiring Computer Science Engineer eager to apply cutting-edge deep learning, computer vision, and modern cloud architectures
-      to high-impact real-world domains. I have hands-on experience developing end-to-end explainable medical AI systems 
-      (retinal fundus imaging & brain MRI tumour quantification), cybersecurity threat detection tools, and containerized cloud platforms.
-      I am committed to continuous learning, rigorous software engineering practices, and building dependable products.
+      I’m a Computer Science & Engineering undergraduate interested in applied AI/ML and software development. I have built projects spanning medical-image analysis, explainable computer vision, URL risk screening, database-backed applications and cloud deployment. I enjoy working across the full project lifecycle: understanding requirements, implementing systems, evaluating results, documenting limitations and iterating on feedback.
     </p>
   </section>
 
@@ -551,7 +606,7 @@
           <span class="card-badge">2023 – 2024</span>
         </div>
         <div class="muted">
-          Percentage: <strong>80%</strong><br />
+          Percentage: <strong>79.66%</strong><br />
           Stream: Science
         </div>
       </article>
@@ -565,7 +620,7 @@
           <span class="card-badge">Completed</span>
         </div>
         <div class="muted">
-          Percentage: <strong>82.57%</strong>
+          Basirhat High School
         </div>
       </article>
     </div>
@@ -718,20 +773,17 @@
         </div>
         <div class="muted">
           <p style="margin: 0 0 0.5rem 0; line-height: 1.5; color: #d1d5db;">
-            End-to-end medical-AI clinical decision support system for automated Diabetic Retinopathy (DR) screening, 
-            referable DR triage, and sub-retinal biomarker quantification — integrating <strong>EfficientNet-B0</strong> for 
-            5-stage severity grading, <strong>UNet++ / Depthwise Separable UNet</strong> ensembles for multi-class lesion segmentation 
-            (Microaneurysms, Hemorrhages, Hard Exudates, Soft Exudates), <strong>ResNet-18</strong> for anatomical landmark localization (Optic Disc & Fovea) and image quality assessment, 
-            calibrated via <strong>Temperature Scaling</strong> and explained using <strong>Grad-CAM</strong> visual saliency maps.
+            A modular retinal-image research prototype for diabetic-retinopathy grading, image-quality assessment, lesion and vessel analysis, landmark localisation and Grad-CAM visualisation. The repository documents which pipeline modules are implemented and which architecture stages remain integration-level work.
           </p>
           <ul style="margin: 0.4rem 0; padding-left: 1.2rem; line-height: 1.5;">
             <li><strong>Stack:</strong> Python, PyTorch, Torchvision, Segmentation Models PyTorch (SMP), Streamlit, OpenCV, Plotly, NumPy, Pandas, SciPy, ReportLab</li>
             <li><strong>Architecture:</strong> Multi-Stage Medical CV Pipeline (Dual IQA & Contrast-Limited Adaptive Histogram Equalization → Calibrated 5-Class EfficientNet-B0 Grading → 4-Class Lesion Segmentation UNets → Vessel & Landmark Localizer → Grad-CAM XAI → Automated Clinical PDF Reporting)</li>
-            <li><strong>Performance:</strong> 85.7% Sensitivity · 96.5% Specificity for Referable DR (Quadratic Weighted Kappa &kappa; = 0.862) · 40.5% ECE reduction (calibrated ECE: 0.032) · Latency: ~11.5ms GPU / ~35.7ms CPU (86.5 FPS)</li>
-            <li><strong>Key Highlights:</strong> Explainable AI (Grad-CAM heatmaps), pixel-level microaneurysm & exudate segmentation, vessel density quantification, Optic Disc & Fovea spatial tracking, confidence calibration, and automated clinical diagnostic report generation.</li>
+            <li><strong>Implementation:</strong> EfficientNet-B0 grading, ResNet18 image-quality assessment, Grad-CAM and temperature scaling; optional segmentation and landmark modules are documented in the repository.</li>
+            <li><strong>Evaluation:</strong> See the repository's recorded evaluation and limitations before interpreting model results. Not all architecture-diagram stages are integrated into the application.</li>
           </ul>
           <div style="margin-top: 0.7rem; font-size: 0.85rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
-            <span>🌐 <strong>Live App:</strong> <a href="https://dr-screening-system-joy.streamlit.app/" target="_blank" rel="noopener noreferrer">dr-screening-system-joy.streamlit.app</a></span>
+            <span>🌐 <strong>Live Demo:</strong> <a href="https://dr-screening-system-joy.streamlit.app/" target="_blank" rel="noopener noreferrer">Open application</a></span>
+            <span>📂 <strong>Source:</strong> <a href="https://github.com/joyghatak/DR_SCREENING_SYSTEM" target="_blank" rel="noopener noreferrer">GitHub repository</a></span>
           </div>
         </div>
       </article>
@@ -746,8 +798,12 @@
           <span class="card-badge">PyTorch • Attention U-Net • EfficientNet-B0 • MC Dropout</span>
         </div>
         <div class="muted">
+          <figure class="project-visual">
+            <img src="https://raw.githubusercontent.com/joyghatak/Neuroscan-AI/main/neuroscan_v3_artifacts/neuroscan_v3_artifacts/xai/unified_glioma.png" alt="NeuroScan AI example showing a brain MRI explanation visualisation" loading="lazy" />
+            <figcaption>Example explainability output from the NeuroScan AI repository.</figcaption>
+          </figure>
           <p style="margin: 0 0 0.5rem 0; line-height: 1.5; color: #d1d5db;">
-            Comprehensive deep learning and explainable AI framework for automated Brain MRI analysis — combining 
+            Research implementation for brain MRI analysis — combining 
             <strong>Otsu skull-stripping</strong>, an <strong>Attention U-Net</strong> for sub-region tumour segmentation & ROI extraction, 
             an <strong>EfficientNet-B0</strong> classifier for 4-class pathology grading (Glioma, Meningioma, Pituitary tumour, and No Tumour), 
             <strong>Monte Carlo (MC) Dropout</strong> (30 stochastic forward passes) and <strong>Test-Time Augmentation (TTA)</strong> for epistemic uncertainty quantification, 
@@ -757,10 +813,11 @@
             <li><strong>Stack:</strong> Python, PyTorch, Torchvision, Streamlit, OpenCV, NumPy, Matplotlib, ReportLab, SciPy</li>
             <li><strong>Architecture:</strong> Multi-Stage Neuro-Imaging Pipeline (Otsu Skull Stripping & Brain Crop → Attention U-Net Tumour Segmentation → Full-Image & ROI Classification → Fitted Uncertainty Ensemble [0.75 × MC Dropout + 0.25 × TTA] → Grad-CAM XAI → Automated Clinical PDF Report)</li>
             <li><strong>Performance:</strong> 98.79% Test Accuracy · 98.84% Macro F1 · Cohen’s &kappa; = 0.9835 on BRISC2025 cohort (Segmentation: 0.8400 Test Dice · 0.7756 IoU)</li>
-            <li><strong>Key Highlights:</strong> Sub-voxel tumour mask segmentation, epistemic/aleatoric uncertainty banding, Grad-CAM visual interpretability, 4-tier risk classification, fast inference mode, and downloadable clinical research PDF reports.</li>
+            <li><strong>Scope:</strong> Attention U-Net segmentation, EfficientNet-B0 classification, MC Dropout, test-time augmentation and Grad-CAM. Results are specific to the documented BRISC2025 evaluation and are not evidence of clinical readiness.</li>
           </ul>
           <div style="margin-top: 0.7rem; font-size: 0.85rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
-            <span>🌐 <strong>Live App:</strong> <a href="https://neuroscan-ai-joy.streamlit.app/" target="_blank" rel="noopener noreferrer">neuroscan-ai-joy.streamlit.app</a></span>
+            <span>🌐 <strong>Live Demo:</strong> <a href="https://neuroscan-ai-joy.streamlit.app/" target="_blank" rel="noopener noreferrer">Open application</a></span>
+            <span>📂 <strong>Source:</strong> <a href="https://github.com/joyghatak/Neuroscan-AI" target="_blank" rel="noopener noreferrer">GitHub repository</a></span>
           </div>
         </div>
       </article>
@@ -776,20 +833,17 @@
         </div>
         <div class="muted">
           <p style="margin: 0 0 0.5rem 0; line-height: 1.5; color: #d1d5db;">
-            Explainable hybrid AI framework for multiclass disease screening, emergency risk assessment,
-            and clinical decision support — combining a deep neural network, a tuned Bernoulli Naive Bayes model,
-            an independent rule-based clinical cross-check engine, and occlusion-based XAI to predict across 
-            <strong>754 diseases</strong> from <strong>324 clinical symptoms</strong>, validated on 
-            <strong>246,926 patient records</strong> (49,386 held-out test cohort).
+            An AI-assisted symptom-screening research prototype with emergency red-flag assessment, condition ranking, symptom attribution and report generation. The committed model metadata selects <strong>Bernoulli Naive Bayes</strong> for deployed probability predictions; the trained DNN is retained for comparison, while the rule engine provides a separate cross-check.
           </p>
           <ul style="margin: 0.4rem 0; padding-left: 1.2rem; line-height: 1.5;">
             <li><strong>Stack:</strong> Python, TensorFlow, Scikit-learn, Streamlit, NumPy, Pandas, ReportLab</li>
-            <li><strong>Architecture:</strong> Hybrid AI Ensemble (DNN + Bernoulli Naive Bayes + Rule-Based Engine + 4-Tier Emergency Triage)</li>
-            <li><strong>Performance:</strong> 87.28% Top-1 · 96.53% Top-3 · 98.32% Top-5 accuracy (99.95% accuracy for high-confidence predictions)</li>
-            <li><strong>Key Highlights:</strong> Occlusion attribution (XAI), emergency red-flag triage, confidence calibration, interactive clinical assistant, and automated PDF medical report export.</li>
+            <li><strong>Stack:</strong> Python, TensorFlow, Scikit-learn, Streamlit, NumPy, Pandas and ReportLab.</li>
+            <li><strong>Evaluation:</strong> The README records 87.28% top-1, 96.53% top-3 and 98.32% top-5 held-out test accuracy for the selected Naive Bayes model. Dataset duplicates and conflicting-record patterns are documented as evaluation caveats.</li>
+            <li><strong>Responsible use:</strong> Educational/research prototype only; not a diagnostic service or substitute for professional care.</li>
           </ul>
           <div style="margin-top: 0.7rem; font-size: 0.85rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
-            <span>🌐 <strong>Live App:</strong> <a href="https://health-bandhu-joy.streamlit.app/" target="_blank" rel="noopener noreferrer">health-bandhu-joy.streamlit.app</a></span>
+            <span>🌐 <strong>Live Demo:</strong> <a href="https://health-bandhu-joy.streamlit.app/" target="_blank" rel="noopener noreferrer">Open application</a></span>
+            <span>📂 <strong>Source:</strong> <a href="https://github.com/joyghatak/Health-Bandhu" target="_blank" rel="noopener noreferrer">GitHub repository</a></span>
           </div>
         </div>
       </article>
@@ -805,17 +859,17 @@
         </div>
         <div class="muted">
           <p style="margin: 0 0 0.5rem 0; line-height: 1.5; color: #d1d5db;">
-            An intelligent cybersecurity application designed to identify malicious URLs, fraudulent domains, and phishing threats 
-            in real time using advanced heuristic feature engineering, lexical analysis, and supervised machine learning classification.
+            A URL-inspection research prototype that combines hostname checks, configured trusted-domain lists, handcrafted lexical features and a trained Random Forest classifier to flag potentially suspicious URLs. It is a screening aid, not a guarantee that a URL is safe or malicious.
           </p>
           <ul style="margin: 0.4rem 0; padding-left: 1.2rem; line-height: 1.5;">
             <li><strong>Stack:</strong> Python, Scikit-learn, Streamlit, Pandas, NumPy, Regex</li>
-            <li><strong>Feature Engineering:</strong> Analyzes 20+ URL lexical indicators (Shannon entropy, IP presence, shortening services, suspicious TLDs, token count, and delimiter patterns)</li>
-            <li><strong>Detection Engine:</strong> High-precision classification ensemble with low false-positive rates, providing instant risk scoring and real-time security alerts against malicious redirect attacks</li>
-            <li><strong>Key Highlights:</strong> Fast batch and single-URL inference, heuristic explainability metrics, and responsive security dashboard.</li>
+            <li><strong>Feature Engineering:</strong> 13 documented URL indicators covering URL/hostname/path lengths, punctuation, HTTPS, IP hosts, suspicious words, brand strings and subdomain patterns.</li>
+            <li><strong>Detection:</strong> Random Forest inference combined with configured blacklist, trusted-domain and heuristic checks. These lists are not a live threat-intelligence feed.</li>
+            <li><strong>Evaluation:</strong> The repository does not currently document a reproducible headline accuracy; dataset provenance, domain/time-separated testing and false-positive analysis remain important next steps.</li>
           </ul>
           <div style="margin-top: 0.7rem; font-size: 0.85rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
-            <span>🔗 <strong>Repository:</strong> <a href="https://joyghatak-phishing-detector.streamlit.app/" target="_blank" rel="noopener noreferrer">joyghatak-phishing-detector.streamlit.app</a></span>
+            <span>🌐 <strong>Live Demo:</strong> <a href="https://joyghatak-phishing-detector.streamlit.app/" target="_blank" rel="noopener noreferrer">Open application</a></span>
+            <span>📂 <strong>Source:</strong> <a href="https://github.com/joyghatak/phishing-detector-pro" target="_blank" rel="noopener noreferrer">GitHub repository</a></span>
           </div>
         </div>
       </article>
@@ -869,7 +923,7 @@
         </div>
         <div class="muted">
           <p style="margin: 0 0 0.4rem 0;">
-            A full-stack, containerized cloud web application providing real-time stock tracking, automated purchase & sales transactional processing, and business financial analytics.
+            A PHP-based inventory application for product, supplier and customer management, purchase/sales transactions, stock tracking and inventory reporting.
           </p>
           <ul>
             <li><strong>Stack:</strong> PHP 8.2, MySQL, SQLite, Docker, Apache, HTML5/CSS3</li>
@@ -1048,8 +1102,7 @@
       <article class="card">
         <div class="card-title">Hackathons & Technical Challenges</div>
         <div class="muted">
-          Participated in PARADOX Hackathon (Team Entropy) and Amazon ML Challenge 2026
-          (Business Entity Resolution).
+          Focused on team coordination, problem framing and collaborative technical development.
         </div>
       </article>
     </div>
@@ -1071,9 +1124,8 @@
 
       <div class="contact-list">
         <div><strong>Email:</strong> <a href="mailto:joyghatak0099@gmail.com">joyghatak0099@gmail.com</a></div>
-        <div><strong>Phone:</strong> <a href="tel:+919332993088">+91 93329 93088</a></div>
-        <div><strong>GitHub:</strong> <a href="https://github.com/joyghatak" target="_blank">github.com/joyghatak</a></div>
-        <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/joy-ghatak-85b96a32a/" target="_blank">linkedin.com/in/joy-ghatak</a></div>
+        <div><strong>GitHub:</strong> <a href="https://github.com/joyghatak" target="_blank" rel="noopener noreferrer">github.com/joyghatak</a></div>
+        <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/joy-ghatak-85b96a32a/" target="_blank" rel="noopener noreferrer">linkedin.com/in/joy-ghatak</a></div>
       </div>
     </div>
   </section>
