@@ -1,36 +1,26 @@
-# 💼 Portfolio Website | Joy Ghatak
+# Joy Ghatak — Personal Portfolio
 
-A personal portfolio website showcasing my skills, education, projects, certifications, achievements, and contact details.  
-Designed to support internship and job opportunities in the field of Computer Science and Engineering.
+A responsive, single-page portfolio presenting my academic background, technical interests, selected projects, and contact links.
 
----
+## Live Website
 
-## 🚀 Features
-- Responsive and modern single-page design  
-- Highlights academic background & technical skills  
-- Project descriptions with future demo links  
-- Direct contact section with phone and email  
-- Social links to GitHub & LinkedIn  
+[Visit the portfolio](https://joyghatak.github.io/JOY-GHATAK-PORTFOLIO/)
 
----
+## Built With
 
-## 🔗 Live Portfolio (Coming Soon)
-Will be hosted using GitHub Pages.
+- HTML5
+- CSS3
+- JavaScript
 
----
+## Repository
 
-## 🧑‍💻 Tech Stack
-- **HTML5**
-- **CSS3 (Inline Styling)**
-- JavaScript (for footer year update)
+This repository contains the source for the portfolio website. The deployed page is published through GitHub Pages.
 
----
+## Connect
 
-## 📬 Connect With Me
-- **GitHub**: [https://github.com/joyghatak](https://github.com/joyghatak)
-- **LinkedIn**: [https://www.linkedin.com/in/joy-ghatak-85b96a32a/](https://www.linkedin.com/in/joy-ghatak-85b96a32a/)
-- **Email**: joyghatak0099@gmail.com
+- **GitHub:** [@joyghatak](https://github.com/joyghatak)
+- **LinkedIn:** [Joy Ghatak](https://www.linkedin.com/in/joy-ghatak-85b96a32a)
 
----
+## Feedback
 
-✨ Feel free to explore the source code and share suggestions!
+Suggestions and constructive feedback are welcome. Please use GitHub Issues for actionable bug reports or improvements.
