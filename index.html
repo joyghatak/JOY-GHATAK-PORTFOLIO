@@ -481,6 +481,7 @@
         <a href="#education">Education</a>
                 <a href="#experience">Experience</a>
 <a href="#skills">Skills</a>
+        <a href="#coding-practice">Coding Practice</a>
         <a href="#projects">Projects</a>
         <a href="#certifications">Certifications</a>
         <a href="#achievements">Achievements</a>
@@ -728,6 +729,45 @@
         </div>
       </div>
     </div>
+  </section>
+
+  <!-- NEETCODE CODING PRACTICE -->
+  <section id="coding-practice">
+    <span class="section-pill">Problem Solving & DSA</span>
+    <h2 class="section-title">
+      <span class="accent"></span> NeetCode Progress
+    </h2>
+
+    <article class="card card-featured">
+      <div class="card-header">
+        <div>
+          <div class="card-title">NeetCode Problem Tracker</div>
+          <div class="card-subtitle">Automatically synchronised from my NeetCode GitHub submissions</div>
+        </div>
+        <span class="card-badge">Live progress</span>
+      </div>
+      <div class="muted" style="display:flex; flex-wrap:wrap; gap:1.4rem; align-items:center;">
+        <div>
+          <div style="font-size:2.2rem; line-height:1.2; font-weight:700; color:#38bdf8;" id="neetcode-problem-count">Loading…</div>
+          <div class="muted">Unique problems tracked</div>
+        </div>
+        <div>
+          <div style="font-size:1.45rem; line-height:1.4; font-weight:600; color:#e5e7eb;" id="neetcode-submission-count">—</div>
+          <div class="muted">Synced submission files</div>
+        </div>
+      </div>
+      <p class="muted" id="neetcode-last-updated" style="font-size:0.78rem; margin:0.8rem 0 0;">
+        Loading latest sync time…
+      </p>
+      <p class="muted" style="font-size:0.82rem;">
+        The tracker refreshes automatically whenever NeetCode GitHub Sync adds or updates a solution.
+        For an accurate solved count, configure NeetCode Sync to publish accepted submissions only.
+      </p>
+      <div style="margin-top:0.7rem; display:flex; gap:0.8rem; flex-wrap:wrap;">
+        <a class="btn btn-outline" href="https://github.com/joyghatak/neetcode-submissions" target="_blank" rel="noopener noreferrer">View NeetCode solutions</a>
+        <a class="btn btn-outline" href="https://neetcode.io/profile/github" target="_blank" rel="noopener noreferrer">NeetCode Sync settings</a>
+      </div>
+    </article>
   </section>
 
   <!-- PROJECTS -->
@@ -1111,6 +1151,40 @@
 
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
+
+  async function loadNeetCodeProgress() {
+    const countEl = document.getElementById("neetcode-problem-count");
+    const submissionsEl = document.getElementById("neetcode-submission-count");
+    const updatedEl = document.getElementById("neetcode-last-updated");
+    const statsUrl = "https://raw.githubusercontent.com/joyghatak/neetcode-submissions/main/stats.json?cacheBust=" + Date.now();
+
+    try {
+      const response = await fetch(statsUrl, { cache: "no-store" });
+      if (!response.ok) throw new Error("Progress data is unavailable.");
+      const stats = await response.json();
+
+      if (!Number.isFinite(stats.problemCount) || !Number.isFinite(stats.submissionCount)) {
+        throw new Error("Progress data format is invalid.");
+      }
+
+      countEl.textContent = stats.problemCount.toLocaleString();
+      submissionsEl.textContent = stats.submissionCount.toLocaleString();
+
+      const updatedAt = new Date(stats.lastUpdatedUtc);
+      updatedEl.textContent = Number.isNaN(updatedAt.getTime())
+        ? "Progress sync is active."
+        : "Last synced: " + new Intl.DateTimeFormat(undefined, {
+            dateStyle: "medium",
+            timeStyle: "short"
+          }).format(updatedAt);
+    } catch (error) {
+      countEl.textContent = "Unavailable";
+      submissionsEl.textContent = "—";
+      updatedEl.textContent = "Progress data could not be loaded. Visit the NeetCode solutions repository for the latest submissions.";
+    }
+  }
+
+  loadNeetCodeProgress();
 </script>
 </body>
 </html>
